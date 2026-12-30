@@ -1,0 +1,10 @@
+V6 original RPM-locked V8 sound design, AMG-inspired, NOT an authentic G63 recording.
+Stationary texture envelopes derived from licensed real V8 field recordings with averaged and smoothed power spectra and phase-randomized circular reconstruction; their original rev sweeps are deliberately not replayed. Attribution for the three source recordings follows:
+
+# V8 sound design V3 — attribution
+This is a fictional AMG-like engine sound, NOT an authentic G63 recording.
+Engine layer sources, modified by looping, filtering, mono conversion, dynamics processing and playback-rate changes:
+* overmedium — "v8 engine rev.wav", CC0 1.0, https://freesound.org/people/overmedium/sounds/651534/ (unknown car model, identified as a V8 by the recordist).
+* noiseloop — "Acceleration sounds of Ford V8 5 Liter engine", CC BY 3.0, https://freesound.org/people/noiseloop/sounds/455926/ ; license https://creativecommons.org/licenses/by/3.0/ (Ford V8 with Mustang tag; cabin recording; modified as above).
+* marcelweiss — "S63 AMG V8 Engine Revs", CC0 1.0, https://freesound.org/people/marcelweiss/sounds/505321/ (Mercedes S63 AMG V8 BiTurbo).
+Additional pulse, surface, gear, weather and impact audio is original game DSP, not a recording.

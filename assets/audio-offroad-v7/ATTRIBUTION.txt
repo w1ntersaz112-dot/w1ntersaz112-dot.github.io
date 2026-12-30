@@ -1,0 +1,8 @@
+Luxify Offroad V7: recorded engine sample bank. Authentic vehicle field recordings, not an exact Mercedes G63 recording.
+Sources:
+- marcelweiss, S63 AMG V8 Engine Revs, CC0 1.0, https://freesound.org/people/marcelweiss/sounds/505321/ ; actual Mercedes-Benz S63 AMG Coupe V8 BiTurbo at a car park. Preview source: https://cdn.freesound.org/previews/505/505321_7236652-hq.mp3
+- Lumamorph, Eight-cylinder engine idling.wav, CC BY 4.0, https://freesound.org/people/Lumamorph/sounds/636066/ ; actual American V8 idle. https://creativecommons.org/licenses/by/4.0/ ; preview: https://cdn.freesound.org/previews/636/636066_10150854-hq.mp3
+- sketchy.dog, V8 Dodge RAM 1500 Engine Starting, Idling, then Driving for around 1:30 minutes., CC BY 4.0, https://freesound.org/people/sketchy.dog/sounds/760153/ ; real V8 drive captured near mufflers. https://creativecommons.org/licenses/by/4.0/ ; preview: https://cdn.freesound.org/previews/760/760153_14146533-hq.mp3
+- stewart.magrath, Car start 3, CC0 1.0, https://freesound.org/people/stewart.magrath/sounds/847175/ ; real Mercedes petrol automatic driving off gravel onto tarmac (model unspecified). https://cdn.freesound.org/previews/847/847175_11040237-hq.mp3
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+The licensed recordings above are edited into mono loopable WAVs with waveform-grain cuts, local pitch alignment by resampling, overlap crossfades, level normalization and filtering. Every primary engine sample uses recorded waveforms; procedural tone is only a temporary failure/loading fallback. Runtime rate and gain follow simulation RPM/load. No claimed source author endorsement. Exact G63 candidate from Wikimedia Commons has pending license review and is excluded; no paid or ripped assets.

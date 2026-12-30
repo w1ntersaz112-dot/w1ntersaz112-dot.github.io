@@ -1,0 +1,7 @@
+LOCAL PREVIEW ONLY - not cleared for release.
+"Mercedes-Benz G63 - engine and exhaust sound (YouTube gQpcuxAI 6U).opus"
+Author: DEXi. Wikimedia Commons declares CC BY 3.0 Unported:
+https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G63_-_engine_and_exhaust_sound_(YouTube_gQpcuxAI_6U).opus
+The Commons page states original external source license review is pending. This local audition must not be published or distributed until rights are independently confirmed.
+Changes: selected engine-dominated source slices, mono/32k conversion, gentle pitch drift correction, filtering, slow dynamics adjustment, loop crossfades, game RPM and load-dependent playback. No audio taken directly from YouTube.
